@@ -1,3 +1,7 @@
 title: Burak
 description: Computer engineering student
 theme: minima
+header_pages:
+  - about.md
+  - presentation.md
+  - blog.md
